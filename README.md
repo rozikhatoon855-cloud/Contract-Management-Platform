@@ -1,70 +1,73 @@
-# Getting Started with Create React App
+# Contract Management Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a frontend-only Contract Management Platform built using React.  
+It allows users to create reusable contract blueprints, generate contracts from those blueprints, manage contract statuses, and view all created contracts in a dashboard.
 
-## Available Scripts
+The application is designed to be simple, clean, and easy to understand, while still demonstrating proper component structure, state management, and UI organization.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Create contract blueprints with configurable fields  
+  (Text, Date, Checkbox, Signature)
+- Generate contracts from saved blueprints
+- Manage contract lifecycle with multiple statuses
+- Automatically lock or revoke contracts based on status
+- View all saved contracts in a centralized dashboard
+- Clean, full-screen, responsive UI
+- Beginner-friendly and easy-to-run setup
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **React (Create React App)**
+- **JavaScript (ES6)**
+- **CSS (Custom styling, no UI framework)**
+- **npm** for dependency management
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📦 Setup Instructions
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Follow these steps to run the project on your local system:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 1️ Clone the repository
+```bash
+git clone <repository-url>
 
-### `npm run eject`
+### 2 Navigate into the project folder
+    cd contract-management-platform
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 3 Install dependencies
+    npm install
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 4 Start the application
+    npm start
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+###Architecture and Design Decisions
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- The application uses component-based architecture to keep the UI modular and reusable.
 
-## Learn More
+- All core application state (blueprints, contracts, navigation) is managed in App.js using React’s useState hook.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Pages are separated into individual components to improve readability and maintainability.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- Reusable UI components like buttons, cards, and status badges help maintain consistent styling across the application.
 
-### Code Splitting
+- No external UI libraries were used to keep the project lightweight and easy to understand.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+###Assumptions and Limitations
 
-### Analyzing the Bundle Size
+- This is a frontend-only demo application with no backend integration.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- All data is stored in memory, so refreshing the page will reset the data.
 
-### Making a Progressive Web App
+- Authentication, authorization, and persistence are out of scope.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- The application is intended for demonstration and learning purposes only.
 
-### Advanced Configuration
+- Error handling and validations are kept minimal for simplicity.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)

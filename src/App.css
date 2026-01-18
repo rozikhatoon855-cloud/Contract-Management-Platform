@@ -1,38 +1,149 @@
-.App {
-  text-align: center;
+/* ===== FULL SCREEN RESET ===== */
+*{ box-sizing:border-box; }
+html, body, #root { height:100%; width:100%; margin:0; padding:0; }
+
+/* ===== LIGHT BROWN THEME ===== */
+:root{
+  --bg:#f5efe6;
+  --card:#fffaf3;
+  --border:rgba(0,0,0,.14);
+  --text:#2f2a24;
+  --muted:#6b6257;
+
+  --primary:#b08968;
+  --success:#3a7d44;
+  --danger:#b23a48;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* ===== PAGE BACKGROUND ===== */
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  background: linear-gradient(135deg,#865d28 5%,#d5c1a5 45%,#e6d3b1 100%);
+  color:var(--text);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* ===== FULL SCREEN CENTER LAYOUT ===== */
+.container{
+  min-height:100vh;
+  width:100%;
+  display:flex;
+  justify-content:center;     /* center horizontally */
+  align-items:flex-start;     /* top se start, not middle */
+  padding: 40px 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.shell{
+  width: min(1200px, 100%);   /* max 1200, but responsive */
+  display:flex;
+  flex-direction:column;
+  gap: 22px;
 }
 
-.App-link {
-  color: #61dafb;
+/* ===== HEADER ===== */
+.topbar{
+  text-align:center;
+  padding-bottom: 18px;
+  border-bottom:1px solid var(--border);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.topbar h1{
+  margin:0;
+  font-size: 42px;            /* BIG heading */
+  font-weight: 900;
+  letter-spacing: .2px;
+}
+
+.small{
+  margin-top: 8px;
+  font-size: 16px;            /* readable */
+  color: var(--muted);
+}
+
+/* ===== NAV BUTTONS (BIG) ===== */
+.nav{
+  display:flex;
+  justify-content:center;     /* buttons center */
+  gap: 14px;
+  flex-wrap:wrap;
+}
+
+/* ===== BUTTON LOOK (BIG) ===== */
+button{
+  padding: 14px 18px;
+  border-radius: 14px;
+  border:1px solid var(--border);
+  background: rgba(255,255,255,.55);
+  color: var(--text);
+  cursor:pointer;
+  font-weight: 800;
+  font-size: 16px;
+}
+
+button:hover{
+  transform: translateY(-1px);
+  transition: .15s;
+}
+
+/* (Optional) you use Button.jsx, still fine. This is fallback.) */
+
+/* ===== CARD BIG ===== */
+.card{
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 24px;
+}
+
+/* ===== INPUTS BIG ===== */
+.input, .select{
+  width:100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border:1px solid var(--border);
+  background:#fffaf3;
+  color:var(--text);
+  outline:none;
+  font-size: 16px;
+}
+
+.input::placeholder{ color:#8b7d6b; }
+
+/* ===== DROPDOWN VISIBILITY FIX ===== */
+select{ background:#fffaf3; color:#2f2a24; }
+select option{ background:#fffaf3; color:#2f2a24; font-weight:600; }
+select option:hover, select option:checked{ background:#e6d3b1; color:#2f2a24; }
+
+/* ===== ROW / HR ===== */
+.row{ display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
+.hr{ height:1px; border:0; background:var(--border); margin: 18px 0; }
+
+/* ===== TABLE BIG ===== */
+.table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  border:1px solid var(--border);
+  border-radius:18px;
+  overflow:hidden;
+  font-size:16px;
+}
+
+.table th, .table td{
+  padding: 14px 16px;
+  border-bottom:1px solid var(--border);
+  text-align:left;
+}
+
+.table th{
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing:.4px;
+  color: var(--muted);
+  background:#f3e9dc;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px){
+  .topbar h1{ font-size: 30px; }
+  button{ width:100%; }
 }
